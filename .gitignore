@@ -1,0 +1,17 @@
+# Output files
+*.md
+!README.md
+
+# Environment
+.env
+*.env
+
+# Media downloads (created at runtime)
+xiaohongshu/frames/
+xiaohongshu/audio/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
